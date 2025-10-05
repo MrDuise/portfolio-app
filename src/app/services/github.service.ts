@@ -8,7 +8,7 @@ import { Project } from '../models/project.model';
 })
 export class GithubService {
   private readonly GITHUB_API = 'https://api.github.com';
-  private readonly USERNAME = 'MrDuise'; // CHANGE THIS to your GitHub username
+  private readonly USERNAME = 'MrDuise';
 
   constructor(private http: HttpClient) {}
 
