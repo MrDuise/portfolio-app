@@ -1,0 +1,21 @@
+<section id="experience" class="section experience">
+      <div class="container">
+        <div class="section-content">
+          <h2>Professional Experience</h2>
+          <div class="timeline">
+            <div class="timeline-item" *ngFor="let job of experience">
+              <div class="timeline-marker"></div>
+              <div class="timeline-content">
+                <div class="timeline-date">{{ job.startDate }} - {{ job.endDate }}</div>
+                <h3 class="timeline-title">{{ job.position }}</h3>
+                <div class="timeline-company">{{ job.company }}</div>
+                <p class="timeline-description">{{ job.description }}</p>
+                <div class="skills">
+                  <span class="skill" *ngFor="let tech of job.technologies">{{ tech }}</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>

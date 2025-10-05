@@ -1,0 +1,44 @@
+<section id="projects" class="section projects">
+      <div class="container">
+        <h2>Featured Projects</h2>
+        
+        <div class="loading" *ngIf="loading">
+          <i class="fas fa-spinner fa-spin fa-3x"></i>
+          <p>Loading projects from GitHub...</p>
+        </div>
+
+        <div class="error" *ngIf="error">
+          <p>{{ error }}</p>
+        </div>
+
+        <div class="projects-grid" *ngIf="!loading && !error">
+          <div class="project-card" *ngFor="let project of projects">
+            <div class="project-image">
+              <i class="fas" [class]="getIconForLanguage(project.language)"></i>
+            </div>
+            <div class="project-content">
+              <h3>{{ project.name }}</h3>
+              <p>{{ project.description || 'No description available' }}</p>
+              <div class="project-tech">
+                <span class="tech-tag" *ngFor="let topic of project.topics?.slice(0, 5)">
+                  {{ topic }}
+                </span>
+                <span class="tech-tag" *ngIf="project.language">{{ project.language }}</span>
+              </div>
+              <div class="project-stats">
+                <span><i class="fas fa-star"></i> {{ project.stargazers_count }}</span>
+                <span><i class="fas fa-code-branch"></i> {{ project.forks_count }}</span>
+              </div>
+              <div class="project-links">
+                <a [href]="project.html_url" target="_blank">
+                  <i class="fab fa-github"></i> View Code
+                </a>
+                <a [href]="project.homepage" target="_blank" *ngIf="project.homepage">
+                  <i class="fas fa-external-link-alt"></i> Live Demo
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
