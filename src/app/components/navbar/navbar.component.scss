@@ -14,6 +14,7 @@
   justify-content: space-between;
   align-items: center;
   padding: 1rem 0;
+  position: relative;
 }
 
 .logo {
@@ -27,6 +28,42 @@
   height: 30px;
   display: flex;
   align-items: center;
+  z-index: 1001;
+}
+
+.hamburger {
+  display: none;
+  flex-direction: column;
+  justify-content: space-around;
+  width: 30px;
+  height: 25px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  z-index: 1001;
+
+  span {
+    width: 30px;
+    height: 3px;
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 10px;
+    transition: all 0.3s ease;
+    transform-origin: center;
+  }
+
+  &.active span:nth-child(1) {
+    transform: translateY(8px) rotate(45deg);
+  }
+
+  &.active span:nth-child(2) {
+    opacity: 0;
+    transform: translateX(-20px);
+  }
+
+  &.active span:nth-child(3) {
+    transform: translateY(-8px) rotate(-45deg);
+  }
 }
 
 .nav-links {
@@ -88,13 +125,73 @@
   }
 }
 
+// Mobile styles
 @media (max-width: 768px) {
+  .logo {
+    font-size: 1.2rem;
+    min-width: 150px;
+    padding-left: 20px;
+  }
+
+  .hamburger {
+    display: flex;
+    margin-right: 10px;
+  }
+
+  .nav-links {
+    position: fixed;
+    top: 70px;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    background: rgba(30, 58, 138, 0.98);
+    backdrop-filter: blur(20px);
+    padding: 2rem;
+    gap: 1.5rem;
+    transform: translateX(100%);
+    transition: transform 0.3s ease;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    max-height: calc(100vh - 70px);
+    overflow-y: auto;
+
+    &.active {
+      transform: translateX(0);
+    }
+
+    li {
+      width: 100%;
+      text-align: center;
+    }
+
+    a {
+      display: block;
+      padding: 1rem;
+      font-size: 1.1rem;
+
+      &::before {
+        display: none;
+      }
+
+      &:hover {
+        background: rgba(59, 130, 246, 0.2);
+        transform: none;
+      }
+    }
+  }
+
+  .theme-toggle {
+    margin: 0 auto;
+  }
+}
+
+// Tablet styles
+@media (max-width: 1024px) and (min-width: 769px) {
   .nav-links {
     gap: 1rem;
     
     a {
-      padding: 0.5rem;
-      font-size: 0.9rem;
+      padding: 0.5rem 0.75rem;
+      font-size: 0.95rem;
     }
   }
 }

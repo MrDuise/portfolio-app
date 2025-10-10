@@ -14,10 +14,19 @@ export class NavbarComponent {
 
   logoTexts = ['Michael Duisenberg', 'Software Engineer', 'Java Developer', 'Full Stack', 'Backend'];
   currentLogoIndex = 0;
+  isMenuOpen = false;
 
   constructor() {
     setInterval(() => {
       this.currentLogoIndex = (this.currentLogoIndex + 1) % this.logoTexts.length;
     }, 3000);
+  }
+
+   toggleMenu() {
+    this.isMenuOpen = !this.isMenuOpen;
+  }
+
+  closeMenu() {
+    this.isMenuOpen = false;
   }
 }
