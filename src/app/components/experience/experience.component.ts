@@ -28,4 +28,8 @@ export class ExperienceComponent {
       technologies: ['JavaScript', 'Node.js', 'MongoDB', 'React', 'Git']
     }
   ];
+
+  scrollToProjects() {
+    document.getElementById('projects')?.scrollIntoView({ behavior: 'smooth' });
+  }
 }

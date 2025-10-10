@@ -14,4 +14,8 @@ export class AboutComponent {
     'TypeScript', 'MongoDB', 'PostgreSQL', 'AWS', 'Docker',
     'Git', 'REST APIs', 'GraphQL', 'Agile', 'TDD'
   ];
+
+  scrollToExperence() {
+    document.getElementById('experience')?.scrollIntoView({ behavior: 'smooth' });
+  }
 }
