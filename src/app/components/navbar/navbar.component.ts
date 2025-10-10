@@ -12,7 +12,7 @@ export class NavbarComponent {
   @Input() darkMode = false;
   @Output() themeToggle = new EventEmitter<void>();
 
-  logoTexts = ['Michael Duisenberg', 'Software Engineer', 'Java Developer', 'C# Developer', 'Full Stack Dev'];
+  logoTexts = ['Michael Duisenberg', 'Software Engineer', 'Java Developer', 'Full Stack', 'Backend'];
   currentLogoIndex = 0;
 
   constructor() {
