@@ -1,59 +1,59 @@
-# PortfolioApp
+# Michael Duisenberg - Portfolio
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 19.2.0.
+A modern, responsive portfolio website built with Angular 19 to showcase my skills, experience, and projects as a software developer.
 
-## Development server
+## About
 
-To start a local development server, run:
+This portfolio serves as a professional showcase of my work and technical abilities. It's designed to provide potential employers and collaborators with an engaging, interactive way to learn about my background, view my projects, and get in touch.
+
+## Why I Built This
+
+I created this portfolio to:
+- Present my professional experience and projects in a polished, accessible format
+- Demonstrate my frontend development skills with Angular and modern web technologies
+- Improve my visibility when applying to jobs by offering a more engaging alternative to a static resume
+- Showcase my ability to build responsive, user-friendly web applications
+
+## Features
+
+- **Responsive Design**: Fully optimized for desktop, tablet, and mobile devices
+- **Dark/Light Mode**: Toggle between themes for comfortable viewing
+- **Dynamic Content**: Automatically fetches and displays my latest GitHub repositories
+- **Interactive UI**: Smooth animations and transitions throughout
+- **GitHub Integration**: Showcases real projects with live stats
+- **Contact Form**: Easy way for potential employers to reach out
+
+## Tech Stack
+
+- **Angular 19**: Frontend framework (standalone components)
+- **TypeScript**: Type-safe development
+- **SCSS**: Advanced styling with CSS variables for theming
+- **RxJS**: Reactive programming for GitHub API integration
+- **GitHub API**: Dynamic project data
+- **Font Awesome**: Icons and visual elements
+
+## Getting Started
 
 ```bash
+# Install dependencies
+npm install
+
+# Run development server
 ng serve
-```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
-
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
-```
-
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
-
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
-
-```bash
+# Build for production
 ng build
 ```
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+Visit `http://localhost:4200` to view the application.
 
-## Running unit tests
+## Contact
 
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
+Feel free to reach out:
+- **Email**: mrduise@gmail.com
+- **LinkedIn**: [michael-duisenberg](https://linkedin.com/in/michael-duisenberg)
+- **GitHub**: [MrDuise](https://github.com/MrDuise)
 
-```bash
-ng test
-```
+---
 
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+Built with ❤️ using Angular
